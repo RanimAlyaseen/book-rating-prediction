@@ -233,4 +233,5 @@ The supplied artifacts do not document individual task ownership, so this reposi
 - Validate the approach on a larger, representative, provenance-complete book catalog before considering deployment.
 - Reassess the label definition and remove post-publication exposure features if the intended use is prediction before release.
 
-No open-source license has been selected.
+The project code is licensed under the [MIT License](LICENSE). The excluded
+university workbook is not covered; see [data access](data/README.md).
