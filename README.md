@@ -215,10 +215,6 @@ The portfolio edition adds dataset validation, leakage-controlled splitting, tra
 portfolio reconstruction and reproduced experiments were completed under her
 direction and are not presented as work performed during the original course.
 
-Course documents list other team members; those historical listings are noted
-in the [original-project assessment](reports/original-project-assessment.md)
-and are not implementation credits for this repository.
-
 ## Limitations
 
 - The dataset is small, imbalanced, and drawn from a curated bestseller collection.
