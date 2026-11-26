@@ -211,12 +211,13 @@ The portfolio edition adds dataset validation, leakage-controlled splitting, tra
 
 ## Attribution
 
-The original university materials do not provide a consistent contributor list:
+**Project work and original implementation:** Ranim Alyasein. The later
+portfolio reconstruction and reproduced experiments were completed under her
+direction and are not presented as work performed during the original course.
 
-- The final report lists **Tasnim Alibraheem** and **Ranim Alyasein**.
-- Stage 3 materials also list **Fatma Alzhraa Hatip**.
-
-The supplied artifacts do not document individual task ownership, so this repository does not assign specific original components to one team member. The portfolio reconstruction and reproduced experiments were completed later under Ranim Alyasein's direction and are not presented as work performed during the original course.
+Course documents list other team members; those historical listings are noted
+in the [original-project assessment](reports/original-project-assessment.md)
+and are not implementation credits for this repository.
 
 ## Limitations
 

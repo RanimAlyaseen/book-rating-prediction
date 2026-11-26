@@ -34,6 +34,10 @@ The final report describes Naive Bayes, Logistic Regression, SVM, Random Forest,
 
 Historical tables are preserved separately and are not merged into the reproduced benchmark.
 
-## Original contributor records
+## Original course team records
 
-The final report lists Tasnim Alibraheem and Ranim Alyasein. Stage 3 files also list Fatma Alzhraa Hatip. No supplied artifact gives a reliable component-by-component contribution breakdown.
+The final report lists Tasnim Alibraheem and Ranim Alyasein. Stage 3 files also
+list Fatma Alzhraa Hatip. These are historical course-document listings, not
+implementation credits. Ranim Alyasein states that she completed the original
+project work. The supplied artifacts do not independently document individual
+task ownership.
